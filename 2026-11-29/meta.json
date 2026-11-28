@@ -1,0 +1,30 @@
+{
+ "date": "2026-11-29",
+ "date_ko": "2026년 11월 29일 일요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "하나님은 지옥에 갈 사람도 미리 정해 두셨을까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "내 귀에만 들리는 설교: 당회는 맞춤 설교 이어폰을 들일 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "예수님도 공자님, 부처님처럼 4대 성인 중 한 분이잖아요. 좋은 가르침이면 따르면 되지, 왜 굳이 하나님이라고까지 해야 돼요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "소년은 개울가에서 소녀를 보자 곧 윤 초시네 증손녀딸이라는 걸 알 수 있었다."
+  }
+ ]
+}
