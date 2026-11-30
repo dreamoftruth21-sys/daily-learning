@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-01",
+ "date_ko": "2026년 12월 1일 화요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "화장하면 부활할 때 몸은 어떻게 될까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "시간당 1만 2천 원의 급식 봉사 — 당회는 교회를 참여소득 기관으로 등록할 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "성경 목록도 결국 니케아 공의회에서 황제 입맛대로 정한 거잖아. 도마복음 같은 건 빼 버리고."
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "나 하늘로 돌아가리라"
+  }
+ ]
+}
