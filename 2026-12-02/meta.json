@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-02",
+ "date_ko": "2026년 12월 2일 수요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "장로교회에서 받은 세례, 침례교회에 가면 다시 받아야 할까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "3억 원 더 비싼 장로의 건설사 — 당회는 예배당 리모델링을 누구에게 맡길 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "아빠, 학교에서 진화 배웠는데 그럼 창세기는 틀린 거잖아. 교회는 왜 아직도 6일 만에 만들었다고 해?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "I am no bird; and no net ensnares me: I am a free human being with an independen…"
+  }
+ ]
+}
