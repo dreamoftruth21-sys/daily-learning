@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-03",
+ "date_ko": "2026년 12월 3일 목요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "레위기는 문신을 금하는데 돼지고기는 왜 먹어도 될까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "사람 없이 도는 딸기 농장 — 노회는 주일에도 로봇을 돌릴 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "교회에서 하는 봉사요, 결국 전도하려고 하는 거잖아요. 쌀 포대에 예배 시간 적힌 전단지 끼워 주는 거 보면 좀 씁쓸해요."
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "아무도 그에게 水深을 일러 준 일이 없기에"
+  }
+ ]
+}
