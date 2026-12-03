@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-04",
+ "date_ko": "2026년 12월 4일 금요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "내가 지은 죄도 하나님이 정하신 일일까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "조력사망 의뢰서 한 장 — 기독교 호스피스 병원은 전문기관 지정을 내려놓을 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "삼촌, 두 회사 중에 어디 갈지 기도로 정하라는데요. 마음이 편한 쪽이 하나님 뜻이라는데, 그게 그냥 제가 가고 싶은 쪽 아니에요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "I had been my whole life a bell, and never knew it until at that moment I was li…"
+  }
+ ]
+}
