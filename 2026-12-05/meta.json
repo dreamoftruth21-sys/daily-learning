@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-05",
+ "date_ko": "2026년 12월 5일 토요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "하나님은 가난한 사람의 편이실까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "화면 속 최 장로의 교인 등록 신청 — 당회는 업로드된 고인에게 투표권을 줄 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "집사람이 십일조 안 내면 복이 막힌다면서 월급 10%를 꼬박꼬박 교회에 갖다 내요. 이거 돈 받고 복 파는 장사랑 뭐가 달라요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "눈이 오는가 북쪽엔"
+  }
+ ]
+}
