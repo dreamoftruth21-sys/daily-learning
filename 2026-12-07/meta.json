@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-07",
+ "date_ko": "2026년 12월 7일 월요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "목회자는 결혼하지 않는 편이 더 거룩할까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "방언을 재는 머리띠: 교단은 목사 고시에 뇌 측정을 넣을 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "고작 몇십 년 산 죄로 영원히 불탄다는 게 말이 돼? 그건 정의가 아니라 보복이잖아."
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "그러니까 무엇인가를 갖는다는 것은 다른 한편 무엇인가에 얽매인다는 것이다."
+  }
+ ]
+}
