@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-08",
+ "date_ko": "2026년 12월 8일 화요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "예수님은 죽으신 뒤 지옥에 내려가셨을까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "버스가 하루 세 번 다니는 면의 교회 다섯 곳 — 노회는 하나로 합쳐 남는 돈을 세종 개척에 쓸 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "내가 병동에서 매일 보는데, 뇌를 다치면 사람이 완전히 딴사람이 돼. 영혼이 따로 있다는 말, 이제는 못 믿겠어."
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "The voice of the sea is seductive; never ceasing, whispering, clamoring, murmuri…"
+  }
+ ]
+}
