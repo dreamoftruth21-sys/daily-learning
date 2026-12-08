@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-09",
+ "date_ko": "2026년 12월 9일 수요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "이혼한 그리스도인은 다시 결혼해도 될까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "'온전한 십일조' 표시가 붙는 헌금 앱 — 당회는 직분 후보 자격에 소득 연동 십일조를 넣을 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "예수 이름 한 번 못 듣고 돌아가신 우리 아버지는 그럼 지옥에 계신다는 거냐? 그런 하나님을 나더러 믿으라고?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "엄마를 잃어버린 지 일주일째다."
+  }
+ ]
+}
