@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-11",
+ "date_ko": "2026년 12월 11일 금요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "예수님의 죽음은 누구에게 치른 몸값일까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "연 5,000만 원 아끼는 청소 용역 — 당회는 직접 고용을 접을 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "교회는 사랑의 종교라면서 왜 유독 성소수자들만 그렇게 싫어하고 차별해요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "기다리지 않아도 오고"
+  }
+ ]
+}
