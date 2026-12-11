@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-12",
+ "date_ko": "2026년 12월 12일 토요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "성령님은 아버지에게서 나오실까, 아들에게서도 나오실까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "남편이 죽고 4년 뒤 태어난 아들 — 교단은 순직 선교사 유자녀 장학금을 줄 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "사복음서 보면 예수님이 십자가에서 남긴 마지막 말도 다르고 무덤에 간 사람 수도 제각각이잖아요. 이렇게 앞뒤가 안 맞는데 이걸 어떻게 다 사실로…"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "If equal affection cannot be,"
+  }
+ ]
+}
