@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-13",
+ "date_ko": "2026년 12월 13일 일요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "이스라엘은 마지막 때에 다 구원받을까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "혼인신고 미룬 청년 부부 — 당회는 지원과 유아세례를 허용할 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "예수님은 가난한 사람들 편에서 사셨다면서요. 근데 교회는 왜 저렇게 비싼 땅에 으리으리한 건물을 짓고 꾸미는 데 돈을 다 써요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "그에게서는 언제나 비누 냄새가 난다."
+  }
+ ]
+}
