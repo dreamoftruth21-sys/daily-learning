@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-14",
+ "date_ko": "2026년 12월 14일 월요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "예배당을 '성전'이라고 불러도 될까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "인간 유전자로 말문을 연 침팬지 — 당회는 세례를 베풀 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "난 아무리 믿으려 해도 머리에서 의심이 안 떠나더라. 다 확신하지도 못하면서 아멘 하고 앉아 있는 게 가짜 같아서 그냥 나왔어."
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "The relation between what we see and what we know is never settled."
+  }
+ ]
+}
