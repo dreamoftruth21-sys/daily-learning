@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-15",
+ "date_ko": "2026년 12월 15일 화요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "노아의 홍수는 온 지구를 다 덮었을까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "성범죄 전력자의 교인 등록 신청 — 당회는 아이들의 안전과 영혼 구원 사이에서 무엇을 택할 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "목사님이 설교 시간에 특정 정당 찍지 말라고 소리치던데, 교회가 왜 정치 집회장이 되어야 해요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "열두 살 이후 나는 성장할 필요가 없었다."
+  }
+ ]
+}
