@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-16",
+ "date_ko": "2026년 12월 16일 수요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "하나님은 왜 지진이나 질병까지 막지 않으실까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "눈물을 유도하는 예배당 음향·조명 — 당회는 몰입 설비를 들일 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "하나님이 진짜 있으면 내 눈앞에 번쩍 나타나서 보여 주면 되잖아. 왜 굳이 숨어서 안 보이는 걸 믿으라고 해?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "It is very unhappy, but too late to be helped, the discovery we have made that w…"
+  }
+ ]
+}
