@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-17",
+ "date_ko": "2026년 12월 17일 목요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "다른 종교에도 구원이 있을까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "액면가 5%로 빚을 지우는 배드뱅크 — 당회는 구제 예산을 채무 탕감에 쓸 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "지진이나 태풍은 사람 잘못도 아니잖아요. 하나님이 진짜 전능하고 선하다면 그런 재난은 애초에 안 일어나게 막아야 하는 거 아닌가요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "겨울은 강철로 된 무지갠가 보다."
+  }
+ ]
+}
