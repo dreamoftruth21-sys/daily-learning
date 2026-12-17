@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-18",
+ "date_ko": "2026년 12월 18일 금요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "예수님은 십자가에서 정말 하나님께 버림받으셨을까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "뇌혈관을 묶어 장기를 살리는 시술 — 교단 병원은 승인할 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "약자를 돕는 이타심도 결국 집단이 살아남으려고 진화시킨 본능이잖아. 거기에 신이 왜 끼어들어?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "That is happiness; to be dissolved into something complete and great."
+  }
+ ]
+}
