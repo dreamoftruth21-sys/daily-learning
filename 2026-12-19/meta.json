@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-19",
+ "date_ko": "2026년 12월 19일 토요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "타락한 목사에게 받은 세례도 유효할까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "10년 넘은 미자립교회 지원 — 노회는 지원 일몰제를 통과시킬 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "기독교는 평생 남 돕고 착하게 산 스님은 지옥 가고, 온갖 나쁜 짓 다 하다가 죽기 직전에 회개한 사람은 천국 간다면서요? 그건 도덕도 아니고…"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "인생은 살아가면서 탐구하는 것이지, 탐구하면서 살아가는 것이 아니다."
+  }
+ ]
+}
