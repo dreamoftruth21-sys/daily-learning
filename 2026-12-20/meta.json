@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-20",
+ "date_ko": "2026년 12월 20일 일요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "하나님은 결국 모든 사람을 구원하실까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "폐기 직전의 인간 합성 배아 50개 — 교단은 10억 원을 들여 살려낼 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "내 몸에 대한 결정권은 나한테 있잖아요. 아직 사람도 아닌 세포일 뿐인데 왜 교회가 낙태를 죄라고 간섭하나요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "I think we are well advised to keep on nodding terms with the people we used to…"
+  }
+ ]
+}
