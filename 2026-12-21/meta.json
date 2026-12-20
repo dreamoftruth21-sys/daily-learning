@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-21",
+ "date_ko": "2026년 12월 21일 월요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "성경에 없는 성탄절과 추수감사절, 교회는 꼭 지켜야 할까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "철거 계고장 앞 산재 분향소 — 당회는 교회 마당을 내어줄 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "성경은 수천 년 동안 사람이 손으로 베껴 쓰면서 전해진 거잖아요. 원본도 하나 없는데 지금 우리가 읽는 성경이 원래 내용 그대로라고 어떻게 믿어…"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "문학은 유용한 것이 아니기 때문에 인간을 억압하지 않는다."
+  }
+ ]
+}
