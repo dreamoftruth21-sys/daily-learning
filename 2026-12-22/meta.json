@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-22",
+ "date_ko": "2026년 12월 22일 화요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "성경은 하나님이 불러 주신 대로 받아 적은 책일까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "매달 3%씩 사라지는 돈 — 제직회는 교회 적립금을 다 써 버릴 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "기독교가 사랑의 종교라는데, 역사 보면 십자군 전쟁에 마녀사냥까지 피를 제일 많이 흘린 종교 아닌가요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "I come into the peace of wild things"
+  }
+ ]
+}
