@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-23",
+ "date_ko": "2026년 12월 23일 수요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "예수님에게도 하나님의 뜻과 다른 자기 뜻이 있었을까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "면직된 전 담임목사의 퇴직위로금 3억 원 — 당회는 소송을 끝내는 법원 조정안을 받을 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "열심히 기도해도 상황은 변하는 게 없어요. 혼자 허공에 대고 떠드는 기분인데, 기도가 정말 의미가 있나요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "외로운 황홀한 심사(心思)이어니"
+  }
+ ]
+}
