@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-24",
+ "date_ko": "2026년 12월 24일 목요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "원수를 저주하는 시편을 그리스도인이 기도해도 될까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "슬픔을 끄는 신경 패치 — 애통 없는 평안은 신앙인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "주일에 일 좀 한다고 죄인 취급하고, 안식일 안 지키면 벌 받는다는 식이면 우리처럼 주말에 일하는 사람은 신앙생활 하지 말란 소린가?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "No live organism can continue for long to exist sanely under conditions of absol…"
+  }
+ ]
+}
