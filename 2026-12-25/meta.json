@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-25",
+ "date_ko": "2026년 12월 25일 금요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "하나님은 왜 애초에 선악과를 에덴에 두셨을까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "보조금 삭감 앞의 장애인 거주시설 — 교회는 자립 전환을 신청할 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "신이면 신답게 저 위에 있어야지, 사람 아기로 태어났다는 게 말이 돼요? 난 그 얘기가 오히려 신을 우습게 만드는 것 같던데."
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "버려진 섬마다 꽃이 피었다."
+  }
+ ]
+}
