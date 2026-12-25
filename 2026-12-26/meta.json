@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-26",
+ "date_ko": "2026년 12월 26일 토요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "그리스도인은 이 나라를 기독교 국가로 만들어야 할까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "퇴근하면 지워지는 낮의 죄 — 당회는 '기억 분리 칩' 착용자를 장로 후보에서 뺄 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "요즘 AI가 그림도 그리고 글도 쓰고 상담까지 다 해주잖아요. 이러다 인간만 하나님의 형상이라는 말도 곧 옛날 얘기 되는 거 아니에요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "Yet the absence of the imagination had"
+  }
+ ]
+}
