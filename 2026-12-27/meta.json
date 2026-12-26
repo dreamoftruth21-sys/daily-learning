@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-27",
+ "date_ko": "2026년 12월 27일 일요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "세례를 받지 않으면 구원받을 수 없을까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "개인파산 신청 중인 집사의 장로 당선 — 당회는 노회 추천을 승인할 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "교회 다니는 사람들은 무슨 일만 생기면 하나님이 키우려고 주신 시련이라고 하더라. 전능한 분이면 안 아프게도 가르칠 수 있을 텐데, 왜 꼭 사람…"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "폭포는 곧은 절벽을 무서운 기색도 없이 떨어진다"
+  }
+ ]
+}
