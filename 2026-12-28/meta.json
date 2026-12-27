@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-28",
+ "date_ko": "2026년 12월 28일 월요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "성찬식의 떡과 포도주는 단순한 상징일까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "배우자 애착을 고정하는 뇌 시술 — 기술로 만든 정절은 언약인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "산꼭대기로 올라가는 길은 여러 갈래잖아요. 불교나 이슬람이나 다른 종교도 다 같은 신을 향해 가는 것 아닌가요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "Last year is dead, they seem to say,"
+  }
+ ]
+}
