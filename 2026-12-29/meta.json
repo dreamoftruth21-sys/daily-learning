@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-29",
+ "date_ko": "2026년 12월 29일 화요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "하나님은 한 분이실까, 세 분의 공동체이실까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "사기 피해금 12억 원으로 지은 교육관 — 당회는 헌금을 돌려줄 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "성경에 인간이 땅을 정복하고 다스리라고 적혀 있잖아요. 기독교가 자연을 마음대로 써도 되는 물건처럼 가르쳐서 지금 기후 위기까지 온 거 아닌가요…"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "인생은 살기 어렵다는데"
+  }
+ ]
+}
