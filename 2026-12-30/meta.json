@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-30",
+ "date_ko": "2026년 12월 30일 수요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "장로교회 간판에 적힌 '통합'과 '합동'은 무엇이 다를까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "이타성 신경 지표 상위 10% — 교단은 개척 지원금을 몰아줄 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "원래 예수님은 서로 사랑하고 착하게 살라고만 했는데, 바울이 나중에 어려운 교리를 붙여서 기독교라는 종교를 지어낸 거 아닌가요?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "Perhaps one did not want to be loved so much as to be understood."
+  }
+ ]
+}
