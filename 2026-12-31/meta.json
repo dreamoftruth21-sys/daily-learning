@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-31",
+ "date_ko": "2026년 12월 31일 목요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "하나님은 왜 가나안 사람들을 젖먹이까지 죽이라고 하셨을까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "목회활동비 영수증 증빙 — 은밀한 구제인가 불투명한 쌈짓돈인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "목사가 성범죄를 저질렀는데 교회가 피해자를 꽃뱀 취급하고 목사를 감싸더라고요. 이런 범죄를 덮어 주는 종교가 어떻게 거룩합니까?"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "너는 자라 내가 되겠지…… 겨우 내가 되겠지."
+  }
+ ]
+}
