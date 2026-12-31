@@ -1,0 +1,30 @@
+{
+ "date": "2027-01-01",
+ "date_ko": "2027년 1월 1일 금요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "내가 기도하면 하나님의 마음을 바꿀 수 있을까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "임종 3초 전의 5년 — 뇌 속 회심은 참된 구원인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "기독교는 부모를 공경하라고 가르친다면서, 왜 돌아가신 조상한테 밥 한 그릇 올리는 제사는 못 지내게 합니까? 그게 자식이 도리를 버리는 일 아닙…"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "The past beats inside me like a second heart."
+  }
+ ]
+}
