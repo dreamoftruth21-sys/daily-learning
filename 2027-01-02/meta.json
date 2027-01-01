@@ -1,0 +1,30 @@
+{
+ "date": "2027-01-02",
+ "date_ko": "2027년 1월 2일 토요일",
+ "items": [
+  {
+   "slug": "theology",
+   "kicker": "THEOLOGY",
+   "label": "신학",
+   "title": "그리스도인이 전쟁에서 총을 들어도 될까"
+  },
+  {
+   "slug": "thinking",
+   "kicker": "THINKING",
+   "label": "사고 훈련",
+   "title": "연금 없는 60세와 막힌 청년 채용 — 교회 복지법인은 정년을 65세로 늘릴 것인가"
+  },
+  {
+   "slug": "apologetics",
+   "kicker": "APOLOGETICS",
+   "label": "변증",
+   "title": "교회 다닌 지 꽤 됐는데 요즘엔 예배를 드려도 아무 감동이 없어요. 그냥 습관처럼 앉아 있는 건데, 마음도 없으면서 나가는 게 오히려 위선 아닐…"
+  },
+  {
+   "slug": "literature",
+   "kicker": "LITERATURE",
+   "label": "오늘의 문장",
+   "title": "어느 먼 곳의 그리운 소식이기에"
+  }
+ ]
+}
